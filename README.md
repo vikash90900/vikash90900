@@ -35,7 +35,6 @@ I'm a Computer Science and Engineering student at the **University of Delhi**, i
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 **Data Analytics**
@@ -56,18 +55,6 @@ I'm a Computer Science and Engineering student at the **University of Delhi**, i
 Explore more projects on my [GitHub repositories](https://github.com/vikash90900?tab=repositories).
 
 ---
-
-### 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vikash90900&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vikash90900&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=vikash90900&theme=github-dark-blue&hide_border=true)
-
-</div>
 
 ---
 
